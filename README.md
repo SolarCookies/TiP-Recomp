@@ -1,3 +1,8 @@
+> [!CAUTION]
+> **ReTiP is no longer maintained.** Its successor is [DeTiP](https://github.com/SolarCookies/DeTiP), a full x64 source reconstruction. The code is fully readable, runs on host memory, and talks directly to SDL3 and SDL GPU for rendering, input, window creation, etc.
+>
+> Unlike ReTiP, DeTiP uses AI on the code side. ReTiP will stay AI-free and archived here for anyone who wants to fork and continue it.
+
 <img width="3347" height="2198" alt="image" src="https://github.com/user-attachments/assets/8841c75d-1d5b-43f5-b19e-050b05fb7d08" />
 
 > [!IMPORTANT]
